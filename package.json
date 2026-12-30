@@ -1,0 +1,33 @@
+{
+  "name": "millforge-cam",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "three": "0.188.0",
+    "@react-three/fiber": "9.8.2",
+    "lucide-react": "0.468.0",
+    "jspdf": "4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.7",
+    "@types/three": "0.188.0",
+    "typescript": "5.9.2",
+    "vitest": "3.2.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
